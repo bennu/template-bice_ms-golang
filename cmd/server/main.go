@@ -6,10 +6,11 @@ import (
 	"sync"
 
 	"github.com/joho/godotenv"
+	"github.com/sirupsen/logrus"
+
 	"github.com/bennu/template_ms-golang/config"
 	api "github.com/bennu/template_ms-golang/internal"
 	"github.com/bennu/template_ms-golang/pkg/logger"
-	"github.com/sirupsen/logrus"
 )
 
 // @title Go Rest Api

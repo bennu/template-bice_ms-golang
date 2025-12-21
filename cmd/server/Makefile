@@ -6,11 +6,6 @@ fmt:
 
 lint: fmt
 		golint ./...
-.PHONY:lint
-
-vet: lint
-		go vet ./...
-		shadow ./...
 .PHONY:vet
 
 swag: vet
